@@ -223,6 +223,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 ## Simulation
 |  |
 | ------- |
@@ -289,4 +290,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
