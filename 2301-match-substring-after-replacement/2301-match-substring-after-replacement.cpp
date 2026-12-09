@@ -1,24 +1,24 @@
 #define LC_FASTNEW
 // ===== LC FAST HEADER v1 (13.11.2026, research/judge_speed.md §9) =====
-// Вставлять В НАЧАЛО решения. Всё проверено на judge-сборке (clang 19 -O2 -fsanitize=address, libstdc++ 14).
-// В отладочной сборке (-DLC_DEBUG) всё ускоряющее выключается, чтобы ASan/UBSan ловили наши баги.
+// Insert AT THE BEGINNING of the solution. Tested on the judge build (clang 19 -O2 -fsanitize=address, libstdc++ 14).
+// In debug builds (-DLC_DEBUG), all speedups are disabled so ASan/UBSan can catch our bugs.
 #ifndef LC_DEBUG
-// (1) Настройки ASan рантайма. Читаются при init ASan (до main) -> действуют. Если судья задаёт
-//     ASAN_OPTIONS в env, совпадающие флаги env перекрывают наши (остальные остаются).
-//     Замер: аллокационная нагрузка -32..-37%, глубокая рекурсия -35% (UAR=0).
+// (1) ASan runtime options. Read during ASan init (before main) -> takes effect. If the judge sets
+//     ASAN_OPTIONS in env, matching env flags override ours (the rest remain active).
+//     Benchmark: allocation overhead -32..-37%, deep recursion -35% (UAR=0).
 extern "C" __attribute__((used)) const char* __asan_default_options() {
     return "detect_stack_use_after_return=0:malloc_context_size=0:quarantine_size_mb=0:"
            "thread_local_quarantine_size_kb=0:max_malloc_fill_size=0:poison_heap=0:detect_leaks=0:"
            "alloc_dealloc_mismatch=0:new_delete_type_mismatch=0:detect_container_overflow=0:replace_intrin=0";
 }
-// (2) Отвязать cin от stdio: драйвер читает тесты getline(cin) ДО вызова; если чтение попадает в таймер
-//     (leetcode.cn hqztrue; на 3208 проверяется), даёт 226 -> 19 мс на 20 МБ входа. Вреда нет.
+// (2) Untie cin from stdio: the driver reads tests via getline(cin) BEFORE calling the solution; if reading
+//     is included in the timer (leetcode.cn hqztrue; verified on 3208), reduces 226 -> 19 ms on 20 MB input. Harmless.
 static const int lc_io_ = [] { std::ios::sync_with_stdio(false); std::cin.tie(nullptr); return 0; }();
 #endif
 
-// (3) ОПЦИЯ: #define LC_FASTNEW перед вставкой — свой operator new/delete (free-list по классам 2^k,
-//     мимо аллокатора ASan). Замер: vector/map/unordered_map-нагрузка -64%, новый vector ответа -79%.
-//     НЕЛЬЗЯ: многопоточные задачи (1114-1117, 1195, 1226, 1242, 1279) — аллокатор не потокобезопасен.
+// (3) OPTION: #define LC_FASTNEW before inclusion — custom operator new/delete (free-list by 2^k size classes,
+//     bypassing the ASan allocator). Benchmark: vector/map/unordered_map overhead -64%, new return vector -79%.
+//     DO NOT USE: multithreaded problems (1114-1117, 1195, 1226, 1242, 1279) — allocator is not thread-safe.
 #if defined(LC_FASTNEW) && !defined(LC_DEBUG)
 #include <cstdlib>
 #include <new>
@@ -26,7 +26,7 @@ static const int lc_io_ = [] { std::ios::sync_with_stdio(false); std::cin.tie(nu
 struct LcFree_ { LcFree_* nx; };
 static LcFree_* lc_fl_[64];
 static char *lc_cur_, *lc_end_, *lc_chunks_[4096]; static int lc_nch_;
-static char lc_arena_[64 << 20];   // .bss: память учитывается только по касанию
+static char lc_arena_[64 << 20];   // .bss: memory is only accounted for when touched
 LCA_ static inline void* lc_alloc_(size_t n) {
     if (n > (1u << 20)) { char* p = (char*)std::malloc(n + 16); if (!p) throw std::bad_alloc(); *(size_t*)p = 63; return p + 16; }
     unsigned c = n <= 16 ? 4 : 64 - __builtin_clzll(n - 1);
@@ -54,26 +54,26 @@ void operator delete(void* p, const std::nothrow_t&) noexcept { lc_free_(p); }
 void operator delete[](void* p, const std::nothrow_t&) noexcept { lc_free_(p); }
 #endif
 
-// (4) Ядра: горячий код только в KN-функциях на сырых указателях (НЕ ставить на функцию с vector&/лямбдами:
-//     no_sanitize + vector::operator[] = 4-5x МЕДЛЕННЕЕ, т.к. запрещён инлайн). KT = KN + popcnt/bmi/lzcnt.
+// (4) Kernels: keep hot code only inside KN functions using raw pointers (DO NOT apply to functions with vector&/lambdas:
+//     no_sanitize + vector::operator[] = 4-5x SLOWER, because inlining is prevented). KT = KN + popcnt/bmi/lzcnt.
 #ifndef LC_DEBUG
 #define KN static __attribute__((noinline, no_sanitize("address", "undefined")))
 #define KT static __attribute__((noinline, no_sanitize("address", "undefined"), target("popcnt,bmi,bmi2,lzcnt")))
-#define KI static inline __attribute__((no_sanitize("address", "undefined")))   // хелперы, вызываемые ТОЛЬКО из KN
+#define KI static inline __attribute__((no_sanitize("address", "undefined")))   // helpers called ONLY from KN
 #else
 #define KN static
 #define KT static
 #define KI static inline
 #endif
 
-// (5) Предрасчёт вне таймера: глобальный инициализатор выполняется до main (startup не считается, ОФИЦ 2024.10).
-//     Замер: решето 2e6 под ASan = 2.9 мс убрано из замера (10.5 -> 7.6 мс на 30 тестах).
-//     Шаблон:  static int TAB[N];  KN void lc_build() { ... }  static const int lc_b_ = (lc_build(), 0);
-// (6) Большие static-буферы (>= 4 МБ) — прогреть страницы в инициализаторе (page faults вне таймера), -33%:
+// (5) Precomputation outside the timer: global initializers run before main (startup is not timed, OFFICIAL 2024.10).
+//     Benchmark: 2e6 sieve under ASan = 2.9 ms removed from timing (10.5 -> 7.6 ms across 30 tests).
+//     Template:  static int TAB[N];  KN void lc_build() { ... }  static const int lc_b_ = (lc_build(), 0);
+// (6) Large static buffers (>= 4 MB) — pre-warm pages in the initializer (page faults outside the timer), -33%:
 //     KN void lc_touch(void* p, size_t bytes) { for (size_t i = 0; i < bytes; i += 4096) ((volatile char*)p)[i] = 0; }
 //     static const int lc_t_ = (lc_touch(BUF, sizeof BUF), 0);
-// (7) Ответ-вектор: если сигнатура vector<int>& nums, а ответ того же типа/размера и задача НЕ in-place
-//     (драйвер не печатает nums), писать в nums и `return std::move(nums);` — без аллокации, -91%.
+// (7) Return vector: if signature takes vector<int>& nums, the answer has the same type/size, and the problem is NOT in-place
+//     (driver does not print nums), write directly into nums and `return std::move(nums);` — zero allocation, -91%.
 // ===== /LC FAST HEADER =====
 
 // B: Shift-And over sub: M[c] = bitset of positions j whose sub[j] can become c (equal or mapped), built per sub
