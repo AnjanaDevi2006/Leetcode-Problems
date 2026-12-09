@@ -1,25 +1,22 @@
 class Solution {
-
     public boolean matchReplacement(String s, String sub, char[][] mappings) {
-        int n = s.length();
-        int m = sub.length();
-        Map<Character, Set<Character>> mapping = new HashMap<>();
-        for (char[] p : mappings) {
-            mapping.computeIfAbsent(p[0], c -> new HashSet<>()).add(p[1]);
+        boolean[][] allowed = new boolean[128][128];
+        for (char[] mapping : mappings) {
+            allowed[mapping[0]][mapping[1]] = true;
         }
-        for (int i = 0; i < n - m + 1; i++) {
-            for (int j = 0; j < m; j++) {
-                if (
-                    s.charAt(i + j) != sub.charAt(j) &&
-                    (!mapping.containsKey(sub.charAt(j)) ||
-                        !mapping.get(sub.charAt(j)).contains(s.charAt(i + j)))
-                ) {
-                    break;
-                }
-                if (j == m - 1) {
-                    return true;
+
+        char[] text = s.toCharArray();
+        char[] pattern = sub.toCharArray();
+        window:
+        for (int start = 0; start + pattern.length <= text.length; start++) {
+            for (int i = 0; i < pattern.length; i++) {
+                char original = pattern[i];
+                char actual = text[start + i];
+                if (original != actual && !allowed[original][actual]) {
+                    continue window;
                 }
             }
+            return true;
         }
         return false;
     }
