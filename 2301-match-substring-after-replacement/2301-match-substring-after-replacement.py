@@ -1,16 +1,20 @@
 class Solution:
-    def matchReplacement(
-        self, s: str, sub: str, mappings: List[List[str]]
-    ) -> bool:
-        n = len(s)
-        m = len(sub)
-        mapping = defaultdict(set)
-        for p in mappings:
-            mapping[p[0]].add(p[1])
-        for i in range(n - m + 1):
-            for j in range(m):
-                if s[i + j] != sub[j] and s[i + j] not in mapping[sub[j]]:
-                    break
-                if j == m - 1:
-                    return True
-        return False
+    def matchReplacement(self, s, sub, mappings):
+        pos = {}
+        for i, c in enumerate(s):
+            pos[c] = pos.get(c, 0) | (1 << i)
+        allow = {}
+        for a, b in mappings:
+            allow.setdefault(a, set()).add(b)
+        cache = {}
+        res = (1 << len(s)) - 1
+        for j, c in enumerate(sub):
+            if c not in cache:
+                m = pos.get(c, 0)
+                for b in allow.get(c, ()):
+                    m |= pos.get(b, 0)
+                cache[c] = m
+            res &= cache[c] >> j
+            if not res:
+                return False
+        return res != 0
