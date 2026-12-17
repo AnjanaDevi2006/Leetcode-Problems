@@ -1,3 +1,4 @@
+# https://leetcode.com/u/I_Am_Weasel/
 class Solution:
     def longestArithmetic(self, nums: list[int]) -> int:
         n = len(nums)
