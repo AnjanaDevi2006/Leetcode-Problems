@@ -1,16 +1,38 @@
 class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
-        n = len(nums)
-        s = [0] * (n + 1)
-        c = [0] * (n + 1)
-        for i in range(n):
-            s[i + 1] = s[i] + nums[i]
-            c[i + 1] = c[i] + cost[i]
+        base = k * sum(cost)
+        ms = [0]
+        bs = [0]
+        head = 0
+        sn = sc = ans = 0
 
-        f = [0] * (n + 1)
-        for i in range(1, n + 1):
-            f[i] = min(
-                f[j] + s[i] * (c[i] - c[j]) + k * (c[n] - c[j])
-                for j in range(i)
-            )
-        return f[n]
+        for x, w in zip(nums, cost):
+            sn += x
+            sc += w
+
+            val = ms[head] * sn + bs[head]
+            while len(ms) - head > 1:
+                nxt = ms[head + 1] * sn + bs[head + 1]
+                if nxt <= val:
+                    head += 1
+                    val = nxt
+                else:
+                    break
+
+            ans = sn * sc + base + val
+            m = -sc
+            b = ans - k * sc
+
+            while len(ms) - head > 1:
+                m1, b1 = ms[-1], bs[-1]
+                m2, b2 = ms[-2], bs[-2]
+                if (b1 - b2) * (m1 - m) >= (b - b1) * (m2 - m1):
+                    ms.pop()
+                    bs.pop()
+                else:
+                    break
+
+            ms.append(m)
+            bs.append(b)
+
+        return ans
