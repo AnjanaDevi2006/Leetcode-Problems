@@ -187,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0127-word-ladder) |
@@ -219,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0856-score-of-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1096-brace-expansion-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -279,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0856-score-of-parentheses) |
 ## Bit Manipulation
 |  |
