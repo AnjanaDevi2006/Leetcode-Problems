@@ -440,4 +440,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
