@@ -9,7 +9,7 @@ class Solution:
         dummy = ListNode(0, head)
         left = dummy
         right = head
-
+#beats 100%
         while n > 0:
             right = right.next
             n -= 1
