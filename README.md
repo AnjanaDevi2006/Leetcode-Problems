@@ -309,6 +309,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0100-same-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
@@ -361,6 +362,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0100-same-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -393,6 +395,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Function
 |  |
 | ------- |
+| [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [3934-smallest-unique-subarray](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/3934-smallest-unique-subarray) |
 ## Longest Common Subsequence
 |  |
@@ -443,6 +446,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String Matching
 |  |
 | ------- |
+| [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [2301-match-substring-after-replacement](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2301-match-substring-after-replacement) |
 ## Bucket Sort
 |  |
@@ -486,4 +490,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0100-same-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
