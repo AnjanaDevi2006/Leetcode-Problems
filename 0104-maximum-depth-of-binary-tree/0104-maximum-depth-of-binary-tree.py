@@ -4,10 +4,24 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-
 class Solution:
-    def maxDepth(self, root: Optional[TreeNode]) -> int:
+    def maxDepth(self, root: TreeNode | None) -> int:
+        res = 0
         if not root:
-            return 0
+            return res
 
-        return 1 + max(self.maxDepth(root.left), self.maxDepth(root.right))
+        q = collections.deque()
+        q.append(root)
+
+        while q:
+            length = len(q)
+            for _ in range(length):
+                helo = q.popleft()
+                if helo:
+                    if helo.left:
+                        q.append(helo.left)
+                    if helo.right:
+                        q.append(helo.right)
+            res += 1
+
+        return res
