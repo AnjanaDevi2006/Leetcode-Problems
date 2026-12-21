@@ -15,6 +15,7 @@ class Solution:
 
         while q:
             length = len(q)
+# Beats 100%
             for _ in range(length):
                 helo = q.popleft()
                 if helo:
