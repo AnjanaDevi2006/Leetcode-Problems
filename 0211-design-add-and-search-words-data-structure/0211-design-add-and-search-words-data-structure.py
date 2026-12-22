@@ -1,8 +1,9 @@
-class TrieNode:
-    def __init__(self):
-        self.children = [None] * 26
-        self.is_end = False
 
+class TrieNode:
+    def __init__(self, val=None):
+        self.val = val
+        self.children = {}
+        self.end_of_word = False
 
 class WordDictionary:
 
@@ -10,31 +11,33 @@ class WordDictionary:
         self.root = TrieNode()
 
     def addWord(self, word: str) -> None:
-        curr_position = self.root
-        for ch in word:
-            index = ord(ch) - ord("a")
-            if curr_position.children[index] is None:
-                curr_position.children[index] = TrieNode()
-            curr_position = curr_position.children[index]
-        curr_position.is_end = True
+        root = self.root
+        for letter in word:
+            if letter not in root.children:
+                root.children[letter] = TrieNode(letter) 
+            root = root.children[letter]
+        root.end_of_word = True
 
     def search(self, word: str) -> bool:
-        n = len(word)
-
-        def check(curr_position, i):
-            if i == n:
-                return curr_position.is_end
-
-            if word[i] == ".":
-                for j in range(26):
-                    if curr_position.children[j] is not None:
-                        if check(curr_position.children[j], i + 1):
-                            return True
-            else:
-                index = ord(word[i]) - ord("a")
-                if curr_position.children[index] is not None:
-                    if check(curr_position.children[index], i + 1):
+        root = self.root
+        def dfs(i, curr):
+            if i == len(word):
+                return curr.end_of_word 
+            letter = word[i]
+            if letter == ".":
+                for child in curr.children.values():
+                    if dfs(i+1, child):
                         return True
+            if letter not in curr.children:
+                return False
+            else:
+                return dfs(i+1, curr.children[letter])
             return False
 
-        return check(self.root, 0)
+        return dfs(0, root)
+
+
+# Your WordDictionary object will be instantiated and called as such:
+# obj = WordDictionary()
+# obj.addWord(word)
+# param_2 = obj.search(word)
