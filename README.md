@@ -198,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0647-palindromic-substrings](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0647-palindromic-substrings) |
@@ -241,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0102-binary-tree-level-order-traversal](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0127-word-ladder) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -323,6 +325,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -382,11 +385,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -516,6 +521,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0572-subtree-of-another-tree) |
 ## Binary Lifting
 |  |
