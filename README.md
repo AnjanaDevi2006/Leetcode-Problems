@@ -72,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0162-find-peak-element](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
@@ -187,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 |  |
 | ------- |
+| [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [1267-count-servers-that-communicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [1314-matrix-block-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1314-matrix-block-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
@@ -200,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0127-word-ladder](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0208-implement-trie-prefix-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
@@ -228,6 +231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 |  |
 | ------- |
+| [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
 | [1096-brace-expansion-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
@@ -556,4 +560,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
