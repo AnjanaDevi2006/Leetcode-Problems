@@ -1,36 +1,40 @@
 class TrieNode:
     def __init__(self):
-        self.children = {}
-        self.word = False
+        self.children = [None] * 26
+        self.is_end = False
 
 
 class WordDictionary:
+
     def __init__(self):
         self.root = TrieNode()
 
     def addWord(self, word: str) -> None:
-        cur = self.root
-        for c in word:
-            if c not in cur.children:
-                cur.children[c] = TrieNode()
-            cur = cur.children[c]
-        cur.word = True
+        curr_position = self.root
+        for ch in word:
+            index = ord(ch) - ord("a")
+            if curr_position.children[index] is None:
+                curr_position.children[index] = TrieNode()
+            curr_position = curr_position.children[index]
+        curr_position.is_end = True
 
     def search(self, word: str) -> bool:
-        def dfs(j, root):
-            cur = root
+        n = len(word)
 
-            for i in range(j, len(word)):
-                c = word[i]
-                if c == ".":
-                    for child in cur.children.values():
-                        if dfs(i + 1, child):
+        def check(curr_position, i):
+            if i == n:
+                return curr_position.is_end
+
+            if word[i] == ".":
+                for j in range(26):
+                    if curr_position.children[j] is not None:
+                        if check(curr_position.children[j], i + 1):
                             return True
-                    return False
-                else:
-                    if c not in cur.children:
-                        return False
-                    cur = cur.children[c]
-            return cur.word
+            else:
+                index = ord(word[i]) - ord("a")
+                if curr_position.children[index] is not None:
+                    if check(curr_position.children[index], i + 1):
+                        return True
+            return False
 
-        return dfs(0, self.root)
+        return check(self.root, 0)
