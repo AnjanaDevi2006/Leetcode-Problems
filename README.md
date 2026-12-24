@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0069-sqrtx](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -576,4 +577,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0212-word-search-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
