@@ -1,29 +1,24 @@
 class Solution:
-    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        premap = defaultdict(list)
-        for crs, preq in prerequisites:
-            premap[crs].append(preq)
+    def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
+        from collections import defaultdict
 
-        visited = set()
+        indegree = {}
+        adjacency_list = defaultdict(list)
 
-        # Traverse the graph
-        def dfs(crs: int) -> bool:
-            if crs in visited:
-                return False
-            if premap[crs] == []:
-                return True
-
-            visited.add(crs)
-            for preq in premap[crs]:
-                if not dfs(preq):
-                    return False
-
-            visited.remove(crs)
-            premap[crs] = []
-            return True
-        
         for i in range(numCourses):
-            if not dfs(i):
-                return False
+            indegree[i] = 0
 
-        return True
+        for u,v in prerequisites:
+            adjacency_list[v].append(u)
+            indegree[u] += 1
+
+        queue = [node  for node in indegree if indegree[node] == 0]
+        topo_sort = [] 
+        while queue:
+            n = queue.pop(0)
+            topo_sort.append(n)
+            for neighbor in adjacency_list[n]:
+                indegree[neighbor] -= 1
+                if indegree[neighbor] == 0:
+                    queue.append(neighbor)
+        return len(topo_sort) == numCourses
