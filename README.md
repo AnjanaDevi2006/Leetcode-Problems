@@ -266,6 +266,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0127-word-ladder](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [1096-brace-expansion-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1096-brace-expansion-ii) |
@@ -354,6 +355,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0207-course-schedule) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -468,6 +470,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0133-clone-graph) |
+| [0207-course-schedule](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -490,10 +493,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Eulerian Circuit
 |  |
