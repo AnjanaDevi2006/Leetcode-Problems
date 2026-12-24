@@ -1,29 +1,29 @@
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        # Map each course to its prerequisites
-        preMap = {i: [] for i in range(numCourses)}
-        for crs, pre in prerequisites:
-            preMap[crs].append(pre)
+        premap = defaultdict(list)
+        for crs, preq in prerequisites:
+            premap[crs].append(preq)
 
-        # Store all courses along the current DFS path
-        visiting = set()
+        visited = set()
 
-        def dfs(crs):
-            if crs in visiting:
-                # Cycle detected
+        # Traverse the graph
+        def dfs(crs: int) -> bool:
+            if crs in visited:
                 return False
-            if preMap[crs] == []:
+            if premap[crs] == []:
                 return True
 
-            visiting.add(crs)
-            for pre in preMap[crs]:
-                if not dfs(pre):
+            visited.add(crs)
+            for preq in premap[crs]:
+                if not dfs(preq):
                     return False
-            visiting.remove(crs)
-            preMap[crs] = []
-            return True
 
-        for c in range(numCourses):
-            if not dfs(c):
+            visited.remove(crs)
+            premap[crs] = []
+            return True
+        
+        for i in range(numCourses):
+            if not dfs(i):
                 return False
+
         return True
