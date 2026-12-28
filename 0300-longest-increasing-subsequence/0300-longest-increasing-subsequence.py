@@ -1,9 +1,21 @@
+import bisect
+from typing import List
+
+
 class Solution:
     def lengthOfLIS(self, nums: List[int]) -> int:
-        LIS = [1] * len(nums)
+        # tails[k] holds the smallest possible tail value of an increasing
+        # subsequence of length (k + 1) found so far.
+        tails: List[int] = []
 
-        for i in range(len(nums) - 1, -1, -1):
-            for j in range(i + 1, len(nums)):
-                if nums[i] < nums[j]:
-                    LIS[i] = max(LIS[i], 1 + LIS[j])
-        return max(LIS)
+        for num in nums:
+            # Because the sequence must be strictly increasing, find the first
+            # element >= num using lower bound (bisect_left).
+            idx = bisect.bisect_left(tails, num)
+# beats 100%
+            if idx == len(tails):
+                tails.append(num)
+            else:
+                tails[idx] = num
+
+        return len(tails)
