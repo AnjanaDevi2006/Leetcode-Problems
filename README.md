@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0319-bulb-switcher) |
+| [0371-sum-of-two-integers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0371-sum-of-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -372,6 +373,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 |  |
 | ------- |
+| [0371-sum-of-two-integers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0371-sum-of-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1763-longest-nice-substring](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/1763-longest-nice-substring) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
