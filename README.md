@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0057-insert-interval) |
 | [0079-word-search](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
