@@ -11,10 +11,8 @@ class Solution:
 
         for start, end in intervals[1:]:
             if start < last_end:
-                # 겹치므로 현재 구간을 제거 (더 일찍 끝나는 last_end를 유지)
                 removals += 1
             else:
-                # 겹치지 않으므로 기준 끝점을 갱신
                 last_end = end
 
         return removals
