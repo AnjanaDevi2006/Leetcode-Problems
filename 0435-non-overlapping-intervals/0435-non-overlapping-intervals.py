@@ -3,7 +3,7 @@ class Solution:
         if not intervals:
             return 0
 
-        # 끝점(end) 기준 오름차순 정렬
+        
         intervals.sort(key=lambda x: x[1])
 
         removals = 0
