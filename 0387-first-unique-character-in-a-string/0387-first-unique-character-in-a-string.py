@@ -1,14 +1,14 @@
 class Solution:
     def firstUniqChar(self, s: str) -> int:
-        """
-        :type s: str
-        :rtype: int
-        """
-        # build hash map: character and how often it appears
-        count = collections.Counter(s)
+        freq = [0] * 26
         
-        # find the index
-        for idx, ch in enumerate(s):
-            if count[ch] == 1:
-                return idx     
+        # Pass 1: Count occurrences
+        for ch in s:
+            freq[ord(ch) - ord('a')] += 1
+            
+        # Pass 2: Find the first index with count 1
+        for i, ch in enumerate(s):
+            if freq[ord(ch) - ord('a')] == 1:
+                return i
+                
         return -1
