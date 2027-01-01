@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0371-sum-of-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
@@ -110,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0213-house-robber-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
@@ -176,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0208-implement-trie-prefix-tree](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0424-longest-repeating-character-replacement) |
@@ -221,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0704-binary-search) |
@@ -337,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0056-merge-intervals](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
@@ -398,6 +403,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0190-reverse-bits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0371-sum-of-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/AnjanaDevi2006/Leetcode-Problems/tree/master/0672-bulb-switcher-ii) |
