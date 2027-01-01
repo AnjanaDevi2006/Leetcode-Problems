@@ -4,11 +4,8 @@ class Solution:
         max_int = 0x7FFFFFFF
 
         while b != 0:
-            temp = (a & b) << 1
+            carry = (a & b) << 1
             a = (a ^ b) & mask
-            b = temp & mask
+            b = carry & mask
 
-        if a <= max_int:
-            return a
-        else:
-            return ~(a ^ mask)
+        return a if a <= max_int else ~(a ^ mask)
